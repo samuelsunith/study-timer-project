@@ -1,0 +1,80 @@
+body {
+  background-color: white;
+  font-family: Arial;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  transition: background-color 0.5s ease;
+}
+body.work-mode {
+  background-color: lightskyblue;
+}
+body.break-mode {
+  background-color: rgb(59, 224, 18);
+  color: white;
+}
+.heading{
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+}
+.timer-display {
+  font-size: 30px;
+  display: flex;
+  flex-direction: column; 
+  row-gap: 10px; 
+  align-items: center;
+  margin-bottom: 40px;
+  font-weight: bold;
+  font-family: monospace;
+}
+.time-wrapper {
+  display: flex;
+  flex-direction: row;
+  font-size: 20vw;
+}
+.timer-controls {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+#minutes, #seconds {
+  background-color: rgb(209, 209, 209);
+  padding: 10px 20px;
+}
+#start-btn {
+  background-color: rgb(85, 255, 47);
+  color:white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: monospace;
+  font-size: 20px;
+}
+#pause-btn {
+  background-color: rgb(242, 158, 33);
+  color:white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: monospace;
+  font-size: 20px;
+}
+#reset-btn {
+  background-color: rgb(222, 51, 51);
+  color:white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: monospace;
+  font-size: 20px;
+}

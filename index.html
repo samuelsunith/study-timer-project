@@ -2,14 +2,25 @@
 <html>
   <head>
     <title>Study Timer</title>
+    <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <p>Study Timer</p>
-    <div></div>
-    <div></div>
-    <button>Start</button>
-    <button>Pause</button>
-    <button>Reset</button>
-    <script></script>
+    <p class="heading">Study Timer - Pomodoro</p>
+    <audio id="alarm-sound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg" loop></audio>"></audio>
+    <div class="timer-display">
+      <p id="mode">Work Time</p>
+      <div class="time-wrapper">
+        <span id="minutes">25</span>
+        <span class="colon">:</span>
+        <span id="seconds">00</span>
+      </div>
+    </div>
+    <div class="timer-controls">
+      <button id="start-btn" onclick="startTimer()">START</button>
+      <button id="pause-btn" onclick="pauseTimer()" disabled>PAUSE</button>
+      <button id="reset-btn" onclick="resetTimer()">RESET</button>
+    </div>
+
+    <script src="timer.js"></script>
   </body>
 </html>
